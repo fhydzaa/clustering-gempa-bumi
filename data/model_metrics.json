@@ -1,0 +1,40 @@
+{
+  "source_file": "katalog_gempa_v2.tsv",
+  "source_rows": 109864,
+  "rows_after_cleaning": 109341,
+  "rows_dropped_during_cleaning": 523,
+  "invalid_coordinate_rows": 0,
+  "date_start_utc": "2008-11-01T00:31:25.143741+00:00",
+  "date_end_utc": "2023-12-15T23:26:50.949705+00:00",
+  "features": [
+    "magnitude",
+    "depth",
+    "phasecount",
+    "azimuth_gap"
+  ],
+  "scaler": "MinMaxScaler",
+  "dimensionality_reduction": "None (model uses the four scaled features directly)",
+  "algorithm": "AgglomerativeClustering",
+  "n_clusters": 2,
+  "n_neighbors": 10,
+  "connectivity": "kneighbors_graph",
+  "metric": "euclidean",
+  "linkage": "ward",
+  "davies_bouldin_index": 1.1299518315667794,
+  "silhouette_score": 0.3457507516761566,
+  "silhouette_sample_size": 5000,
+  "silhouette_is_sampled": true,
+  "cluster_counts": {
+    "0": 49822,
+    "1": 59519
+  },
+  "notebook_reference": {
+    "davies_bouldin_index": 0.3143436368894029,
+    "silhouette_score_full": 0.7860139030828063,
+    "cluster_counts": {
+      "0": 49822,
+      "1": 59519
+    },
+    "note": "Reference values recorded in the latest uploaded notebook. Rebuilt values may differ if package versions, source rows, or inputs differ."
+  }
+}
